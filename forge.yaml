@@ -1,0 +1,8 @@
+version: 1
+runtime: opencode
+preset: node-v1
+lint: node -e "process.exit(0)"
+test: node -e "process.exit(0)"
+build: node -e "process.exit(0)"
+timeout_minutes: 60
+command_timeout_seconds: 600
