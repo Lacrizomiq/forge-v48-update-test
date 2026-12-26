@@ -10,3 +10,7 @@ test("first returns the first item", () => {
 test("first returns null for an empty list", () => {
   assert.equal(first([]), null);
 });
+
+test("first returns the only item of a one-element list", () => {
+  assert.equal(first(["a"]), "a");
+});
